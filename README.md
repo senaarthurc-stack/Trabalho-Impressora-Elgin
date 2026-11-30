@@ -1,30 +1,37 @@
 # 🖨️ Integração Java com Impressora Elgin i9
-### *(Coloque aqui o nome do seu projeto)*
+Trabalho Elgin
 ---
 
-## 📘 Sobre o Projeto
+## 📘 O que o programa faz
 
-Este projeto foi desenvolvido por alunos com o objetivo de criar uma aplicação Java capaz de se comunicar com a impressora **Elgin i9**, utilizando comandos **ESC/POS**, testes de impressão e interação via porta de comunicação.  
-O trabalho faz parte da disciplina de **Programação Orientada a Objetos**.
+O programa foi desenvolvido em Java com o objetivo de realizar a comunicação com a impressora térmica Elgin i9. Através da biblioteca de comunicação da Elgin e de comandos ESC/POS, o sistema permite executar operações e testes relacionados ao funcionamento da impressora.
 
----
-
-## 🧰 Tecnologias Utilizadas
-
-- **Java 17**
-- **IntelliJ IDEA**
-- **Biblioteca ESC/POS**
-- **Driver/SDK da Elgin i9**
-- *(Opcional)* Maven ou Gradle
+O sistema possui um login de acesso e um menu com funcionalidades que permitem testar a conexão, realizar impressões de texto, enviar comandos ESC/POS, verificar as portas de comunicação e executar diferentes operações disponibilizadas pela impressora.
 
 ---
 
-## 📁 Estrutura do Projeto
+## Como executar o programa
 
-/src → Código-fonte principal
-/lib → Bibliotecas e dependências externas
-/docs → Materiais adicionais e documentação
-/examples → Testes e arquivos de demonstração
+1. Baixe ou clone o repositório do GitHub.
+2. Extraia os arquivos, caso tenha baixado o projeto em ZIP.
+3. Abra o projeto no IntelliJ IDEA.
+4. Verifique se o Java 17 está configurado.
+5. Certifique-se de que os arquivos da biblioteca Elgin e as DLLs necessárias estejam presentes no projeto.
+6. Conecte a impressora Elgin i9 ao computador via USB.
+7. Abra o arquivo Main.java.
+8. Clique em Run para executar o programa.
+9. Realize o login utilizando as credenciais de teste e acesse o menu principal.
+
+---
+
+## Login de teste
+
+Para acessar o sistema, utilize as credenciais de teste configuradas no programa:
+
+* Usuário: teste
+* Senha: 1234
+
+Após inserir as credenciais corretamente, o programa permitirá o acesso ao menu principal, onde estarão disponíveis as funcionalidades de comunicação com a impressora Elgin i9.
 
 
 ---
@@ -54,27 +61,25 @@ O trabalho faz parte da disciplina de **Programação Orientada a Objetos**.
 
 ---
 
-## 🧪 Testes
+## Lista das opções de menu
 
-- Teste de conexão com a impressora
-- Impressão de texto simples
-- Envio de comandos **ESC/POS**
-- Verificação das portas de comunicação
-- Teste com várias mensagens
+   1  - Configurar Conexao
+   2  - Abrir Conexao
+   3  - Fechar Conexao
+   4  - Imprimir Texto
+   5  - Imprimir QRCODE
+   6  - Imprimir Codigo de Barras
+   7  - Imprimir XML SAT
+   8  - Imprimir XML de cancelamento SAT
+   9  - Abrir Gaveta
+   10  - Sinal Sonoro
+   11  - Avançar Papel
+   0  - Sair
 
 ---
 
-## 📚 Documentação Adicional
+## Autores  
 
-- Manual da Impressora **Elgin i9**
-- Documentação do **SDK Elgin**
-- Referência **ESC/POS**
-
----
-
-## 👥 Autores  
-*(em ordem alfabética)*
-
-- Ana Beatriz Souza
-- Carlos Henrique Pereira
-- Marcos Vinicius Almeida
+- Arthur Cunha de Sena
+- Caio Xavier
+- Gustavo Pereira
