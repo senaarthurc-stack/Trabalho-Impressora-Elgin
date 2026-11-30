@@ -83,3 +83,12 @@ Após inserir as credenciais corretamente, o programa permitirá o acesso ao men
 - Arthur Cunha de Sena
 - Caio Xavier
 - Gustavo Pereira
+
+---
+
+## Testes realizados
+
+- Execução do programa no IntelliJ IDEA.
+- Verificação do login e acesso ao menu.
+- Testes de comunicação com a impressora Elgin i9.
+- Testes das funcionalidades de impressão disponíveis.
